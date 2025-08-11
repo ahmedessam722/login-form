@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="log.css" />
+    <title>login</title>
+  </head>
+  <body>
+    <section>
+      <div class="cont">
+        <div class="image">
+          <img src="Asianfamily-rafiki.png" alt="" />
+        </div>
+        <div class="form">
+          <div class="text">
+            <h2>Create an account</h2>
+          </div>
+          <form action="" id="cout_form">
+            <div class="inputs">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" name="userName" placeholder="User Name" id="userName" />
+              <span id = "userNameError"></span>
+            </div>
+            <div class="inputs">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" name="lastName" placeholder="Last Name" id="lastName"/>
+              <span id="lastNameError"></span>
+            </div>
+            <!--  -->
+            <div class="inputs">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" name="E-mail" placeholder="E-mail" id="email"/>
+              <span id="emailError"></span>
+            </div>
+            <!--  -->
+            <div class="inputs">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" name="password" placeholder="password" id="password"/>
+              <span id="passwordError"></span>
+            </div>
+            <button type="submit" class="sign_in" id="signIn">Sign in</button>
+            <div class="link">
+              <a href="#">Do you have an account</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <script src="log.js"></script>
+  </body>
+</html>

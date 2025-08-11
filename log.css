@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+:root {
+  --color-body: #222222;
+  --color-img: #fff;
+  --color-card: #717171;
+}
+section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-body);
+}
+section .cont {
+  width: clamp(550px, 90vw, 750px);
+  height: 450px;
+  display: flex;
+  gap: 10px;
+  background: var(--color-card);
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+section .cont .image {
+  width: 50%;
+  height: 100%;
+  background: var(--color-img);
+  border-radius: 10px;
+}
+section .cont .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+section .cont .form {
+  width: 50%;
+  height: 100%;
+}
+section .cont .form .text {
+  width: 100%;
+  margin: 35px 0;
+  text-align: center;
+}
+section .cont .form .text h2 {
+  color: var(--color-body);
+}
+section .cont .form form .inputs {
+  position: relative;
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: var(--color-img);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+section .cont .form form .inputs i {
+  color: var(--color-card);
+  width: 10%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom-left-radius: 10px;
+  border-top-left-radius: 10px;
+  cursor: pointer;
+}
+section .cont .form form .inputs input {
+  color: var(--color-card);
+  width: 90%;
+  height: 100%;
+  padding: 0 10px;
+  border: none;
+  outline: none;
+  border-bottom-right-radius: 10px;
+  border-top-right-radius: 10px;
+}
+section .cont .form form .inputs span{
+  position: absolute;
+  bottom: -13px;
+  left: 10px;
+  font-size: 10px;
+  color : #faaeae;
+}
+section .cont .form form .sign_in {
+  width: 100%;
+  height: 40px;
+  font-weight: 700;
+  font-size: 18px;
+  background-color: var(--color-img);
+  color: var(--color-card);
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.5s;
+}
+section .cont .form form .sign_in:hover{
+  letter-spacing: 1px;
+}
+section .cont .form form .link{
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+}
+section .cont .form form .link a{
+  font-size: 13px;
+  color: var(--color-img);
+  transition: 0.5s;
+}
+section .cont .form form .link a:hover{
+  color: #6a8dee;
+}
+@media (max-width: 700px) {
+  section .cont {
+    width: clamp(300px, 80vw, 400px);
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.5s;
+  }
+  section .cont .image {
+    width: 100%;
+    height: 40%;
+    background: var(--color-img);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  section .cont .image img {
+    width: 70%;
+    height: 100%;
+  }
+  section .cont .form {
+    width: 100%;
+    height: 60%;
+  }
+  section .cont .form .text {
+    margin: 10px 0;
+  }
+}
